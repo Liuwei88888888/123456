@@ -1,0 +1,24 @@
+{
+  "name": "douyin-text-optimizer",
+  "version": "1.0.0",
+  "description": "抖音文案提取与优化工具",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "axios": "^1.16.1",
+    "body-parser": "^1.20.5",
+    "cors": "^2.8.6",
+    "express": "^4.22.2"
+  },
+  "keywords": [
+    "douyin",
+    "text",
+    "optimizer",
+    "ai"
+  ],
+  "author": "",
+  "license": "MIT"
+}
